@@ -178,6 +178,12 @@
           "title": "公民(統治機構)裁判所",
           "file": "data/civics/saibannsho.json",
           "group": "統治機構"
+        },
+        {
+          "type": "quiz",
+          "title": "公民(統治機構)裁判所 quiz",
+          "file": "data/civics/quiz_judicial_system.json",
+          "group": "統治機構"
         }
       ]
     },
